@@ -35,3 +35,47 @@ for i in (31112,32234,535):
         print(f"for salary {i} is {e}")
     finally:
         print("Executed")
+
+
+class Vector:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
+    # Overload + (addition)
+    def __add__(self, other):
+        if not isinstance(other, Vector):
+            return NotImplemented
+        return Vector(self.x + other.x, self.y + other.y)
+
+    # Overload - (subtraction)
+    def __sub__(self, other):
+        if not isinstance(other, Vector):
+            return NotImplemented
+        return Vector(self.x - other.x, self.y - other.y)
+
+    # Overload * (scalar multiplication)
+    def __mul__(self, scalar):
+        if not isinstance(scalar, (int, float)):
+            return NotImplemented
+        return Vector(self.x * scalar, self.y * scalar)
+
+    # Overload == (equality)
+    def __eq__(self, other):
+        if not isinstance(other, Vector):
+            return NotImplemented
+        return self.x == other.x and self.y == other.y
+
+    # String representation for print()
+    def __str__(self):
+        return f"Vector({self.x}, {self.y})"
+
+
+# Usage
+v1 = Vector(2, 3)
+v2 = Vector(4, 1)
+
+print(v1 + v2)   # Output: Vector(6, 4)
+print(v1 - v2)   # Output: Vector(-2, 2)
+print(v1 * 3)    # Output: Vector(6, 9)
+print(v1 == v2)  # Output: False
