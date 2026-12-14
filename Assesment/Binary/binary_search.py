@@ -15,7 +15,6 @@ def binary_search(arr, target):
     return -1
 
 
-# Sorted list of roll numbers
 roll_nos = [101, 105, 112, 118, 124, 130, 142, 150]
 
 key = 130
