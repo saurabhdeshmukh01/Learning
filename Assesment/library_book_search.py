@@ -41,7 +41,6 @@ def find_first_bug(builds):
     return first_bad
 
 
-# Sorted by ISBN
 library = [
     Book(978013, "Clean Code", "A1"),
     Book(978020, "Design Patterns", "A3"),
@@ -58,7 +57,7 @@ else:
 
 print()
 
-# Build history: "OK" -> working build, "BAD" -> build with bug
+
 builds = ["OK", "OK", "OK", "BAD", "BAD", "BAD", "BAD"]
 bad_idx = find_first_bug(builds)
 
