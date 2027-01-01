@@ -24,6 +24,8 @@ INSERT INTO products (product_id, name, category, price, stock, is_active) VALUE
 (103, 'Ergonomic Chair', 'Furniture', 199.00, 10, TRUE),
 (104, 'USB-C Hub', 'Accessories', 35.00, 50, TRUE),
 (105, 'Desk Lamp', 'Furniture', 24.99, 15, TRUE);
+(106, 'Ergonomic Chair', 'Furniture', 199.00, 10, TRUE),
+(107, 'USB-C Hub', 'Accessories', 35.00, 50, TRUE),
 
 -- 4. READ: Inspect all products
 SELECT * FROM products;
